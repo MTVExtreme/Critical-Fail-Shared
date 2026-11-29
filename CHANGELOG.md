@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.4.13] - 2026-11-29
+
+- Added from the Test server: **Necrocraft, Man-at-Arms** and **Necrocraft 1**, with their art.
+- Updated 4 monsters to match the Test server: Maat Amalgamate (Vessel of the Aten), Zombie (Slavering Maw), Guardian (Swift), and Beholderkin (Gauth 1, with new art).
+- Updated 5 items to match the Test server: Octopus (SoM), Crafty Predator (SoM), Dire Creature, Great Scimitar, and Evasion.
+- Added the Fleshseed Swarm import files used to build the 1.4.12 swarms.
+
 ## [1.4.12] - 2026-11-17
 
 - Added three Fleshseed Swarms to the Voremind: Large (CR 4, 10-foot square), Huge (CR 7, 15-foot square), and Gargantuan (CR 10, 20-foot square, fast healing 10). Each Fleshseed is still Tiny. They use the shared swarm art, Assimilating Blight, and Synaptic Communion. The Gargantuan swarm has Greater Synaptic Communion and Assimilation Tempest.
