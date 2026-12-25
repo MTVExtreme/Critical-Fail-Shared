@@ -2,6 +2,30 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+## [14.1.0] - 2026-12-25
+
+- For Foundry 14.371 and the official Pathfinder 1e 12.x release. Brought everything from the V13 line (1.4.10 to 1.4.13) into the Foundry V14 compendium.
+- Added the beholderkin: Eye of Flame, Eye of Frost, Eye of Chaos, Spectator, Lesser Spectator, Warped Spectator, Warped Death Kiss, Gauth 1 and 2, Gazer, Gazer Swarm, Gorbel, Gorbel Swarm, Gouger, and Clockwork Beholder, with their portraits and tokens.
+- Added Maat Amalgamate (Vessel of the Aten), the Shining Child, Necrocraft (Man-at-Arms), and Necrocraft 1, with their art.
+- Added the three Fleshseed Swarms to the Voremind (Large, Huge, and Gargantuan), with the swarm art, their import files, and `tools/build-fleshseed-swarms.mjs`.
+- Updated Zombie (Slavering Maw) and Guardian (Swift) to match the Test server, and five items: Octopus (SoM), Crafty Predator (SoM), Dire Creature, Great Scimitar, and Evasion.
+- Updated five character sheets that had changed on the V13 line: Huge Fire Elemental, Fiana, Nagao Phenoix, Filius Sephoris, and Siraj Toujou.
+- Removed 72 leftover item records from the damaged Astral Sphinx duplicate that 14.0.1 deleted. They belonged to no creature.
+- Aurelian Elegy and SlumberingLullaby are back in the author list. The module now recommends Critical Fail Spheres instead of pf1spheres.
+- Synced creatures, items, and sheets are stored in V13 form. Critical Fail PF1e Utilities migrates them to Pathfinder v14 when this version first loads.
+
+## [14.0.1] - 2026-10-28
+
+- Brought the V13 line's monster updates (1.4.8 and 1.4.9) into the Foundry V14 compendium.
+- Grand Archive: Canopic Sentry, Index Hound, Shelf Librarian, Atrium Keeper, Silence Warden, Scroll Warden, Archivist Shade, Mananite Sentinel, Vault Colossus, Mananite Scarab Swarm, Mnemonic Moth, Living Ink, Lesser Archive Sphinx, Celestial Ibis, Stasis-Woken Scholar, Deathless Notary, Prism Jackal, Sarcophagus Crocodile, Whispering Serpent, Bibliophage, and the contained Story Eater, in their own Grand Archive folders.
+- Also added from the Test server: Lamia, Grisgol, Cacto, Cacto Giganto, Robot (Marauding Vault), and Robot (Solar Purifier War Machine MK I and MK II), with their art.
+- Updated 19 existing creatures to match the Test server, including the gnoll war band, Dig-Widget, Dread Guard, Iron Lich (Lichpriest), Nimblewright (Elite), Hieracosphinx, Cactus Leshy, Animated Canopic Jar, Starscorched Mutant, Marruspawn Abomination, and the Mummified Green Dragon.
+- The Astral Sphinx now uses the id `CfAstralSphinx01`, matching the V13 line. The old `CfAstralSphinx1` copy and a damaged duplicate with no id were removed.
+- Added the Voremind from the V13 line, in its own folder: Fleshseed, Broodburster, The Reclaimed, Skitterfiend, Thornspitter, Fleshbulwark (plus a variant with its own art), Colossus of Flesh, Broodmind, and The Thousandfold Mind (CR 1 to 18), with portraits and tokens. Every Voremind creature is a living aberration, not undead.
+- Synced creatures are stored in V13 form. Critical Fail PF1e Utilities migrates them to Pathfinder v14 when this version first loads.
+
 ## [14.0.0] - 2026-10-20
 
 - Foundry V14 release. The first version number is the Foundry generation.

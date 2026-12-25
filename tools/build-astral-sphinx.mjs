@@ -11,7 +11,7 @@ if (!pack) {
   process.exit(1);
 }
 
-const ACTOR_ID = "CfAstralSphinx1";
+const ACTOR_ID = "CfAstralSphinx01";
 const ARCHIVE_ID = "CfGrandArchive01";
 const FOLDER_ID = "CfArchiveConstr1";
 const MODULE = "critical-fail-pf1e-utilities";
